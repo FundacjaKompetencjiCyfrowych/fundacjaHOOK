@@ -8,7 +8,7 @@ import { getSeoMetadata } from "@/sanity/metadata/getSeoMetadata";
 
 import UtilityHeader from "@/app/_components/Navigation/UtilityHeader";
 import Navbar from "@/app/_components/Navigation/Navbar";
-import NewsletterButton from "@/app/_components/Newsletter/NewsletterButton";
+// import NewsletterButton from "@/app/_components/Newsletter/NewsletterButton";
 import UpArrowButton from "@/app/_components/Buttons/UpArrowButton";
 import Footer from "@/app/_components/Footer/Footer";
 import { cn } from "@/lib/utils";
@@ -61,7 +61,7 @@ export default async function RootLayout({
         <main className="flex-1">{children}</main>
         <Toaster />
         <SanityPreview />
-        <NewsletterButton />
+        {/* <NewsletterButton /> */}
         <UpArrowButton />
         <Footer
           address={address}
